@@ -1,39 +1,48 @@
 <h1 align="center">Vedant Pingle</h1>
+
 <p align="center">
-  Frontend Development Journey
+  Frontend Development • JavaScript • Web Interfaces
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-f7df1e?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/HTML-5-e34f26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS-3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-User-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C-Basics-00599C?style=flat-square&logo=c&logoColor=white"/>
 </p>
 
 ---
 
 ### About
-I’m currently learning JavaScript and building small web projects while transitioning into frontend development.
 
-I have experience working with HTML, CSS, and basic programming concepts in C.  
-I’ve also used Linux and design tools such as Figma and Adobe XD.
+I build browser-based interfaces using JavaScript, HTML and CSS.
 
-This repository tracks my progress and projects as I work toward entry-level frontend roles.
-
----
-
-### Current Focus
-- JavaScript fundamentals
-- DOM manipulation
-- Small browser-based projects
-- Preparing for React
+Background in Information Technology with exposure to C programming, Linux environments and basic Unity projects.  
+Comfortable working with interface design tools such as Figma and Adobe XD.
 
 ---
 
-### Tools I’ve Used
-| Area | Tools |
-|------|------|
-| Web | HTML, CSS |
-| Programming | C |
-| Environment | Linux |
-| Design | Figma, Adobe XD, Photoshop |
-| Other | Unity (basic projects) |
+### Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,ps,unity,linux" />
+</p>
+
+---
+
+### Direction
+Modern frontend development and web application development.
 
 ---
 
 ### Contact
-- LinkedIn: https://linkedin.com/in/v3dantpingle
-- Email: vedant.pingle123@gmail.com
+
+<p>
+  <a href="https://linkedin.com/in/v3dantpingle">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:vedant.pingle123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
